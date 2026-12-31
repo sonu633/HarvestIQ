@@ -67,8 +67,8 @@ harvestiq-phase1/
 │   ├── processed/
 │   │   └── Clean the market data
          
- ![HarvestIQ Dashboard](https://github.com/sonu633/HarvestIQ/blob/main/Screenshot_2026-12-19-12-39-01-72_96b26121e545231a3c569311a54cda96.jpg)
-             Remove duplicate records by setting them aside with a documented reason.
+ 
+  Remove duplicate records by setting them aside with a documented reason.
 Identify missing values.
 Check date formats.
 Ensure the commodity name is consistent.
@@ -85,6 +85,5 @@ Define each measure only once.
 │
 ├── https://github.com/sonu633/HarvestIQ/blob/main/README.md
 # Calculate client measures
-![HarvestIQ Dashboard](https://github.com/sonu633/HarvestIQ/blob/main/Screenshot_2026-12-19-13-28-55-75_96b26121e545231a3c569311a54cda96.jpg)
 
 
